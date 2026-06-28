@@ -1,0 +1,38 @@
+# Build output
+target/
+build/
+*.jar
+!**/maven-wrapper.jar
+
+# Maven wrapper downloaded jar
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE — IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# IDE — Eclipse / STS
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# IDE — VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Stray curl/HTTP artifacts
+/spring-trade/200
+/spring-trade/401
+/spring-trade/get
