@@ -123,15 +123,3 @@ Key settings in `src/main/resources/application.properties`:
 ```bash
 ./mvnw test
 ```
-
-## Guides
-
-The `tutorial/` directory documents how this project is built and how to take it further:
-
-- **[BUILD-GUIDE.md](docs/BUILD-GUIDE.md)** — Part I: build the skeleton one runnable slice at a time.
-- **[PRODUCTION-GUIDE.md](docs/PRODUCTION-GUIDE.md)** — Part II: take it to a production-grade
-  paper-trading platform — full order lifecycle + matching engine, a believable market-data engine,
-  positions/holdings, funds/margins/charges, GTT, historical candles, then errors, refresh tokens,
-  rate limiting, Flyway, metrics, tests, and a Docker/CI ship pipeline.
-- **[concepts/](docs/concepts/)** — deep-dives (Spring core/IoC, auto-config, JPA, REST/DTOs,
-  security/JWT, WebSockets, transactions).
